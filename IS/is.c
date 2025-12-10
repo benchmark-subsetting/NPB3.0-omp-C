@@ -189,6 +189,10 @@ INT_TYPE test_index_array[TEST_ARRAY_SIZE],
 /* function prototypes */
 /***********************/
 double	randlc( double *X, double *A );
+double timer_read(int n);
+void timer_clear(int n);
+void timer_start(int n);
+void timer_stop(int n);
 
 void full_verify( void );
 
